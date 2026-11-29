@@ -1,5 +1,5 @@
 // Service worker: permite instalar la app y abrirla sin conexión (los datos se sincronizan al reconectar).
-const CACHE = "crdp-horas-v2";
+const CACHE = "crdp-horas-v3";
 const SHELL = ["./", "./index.html", "./config.js", "./assets/styles.css", "./assets/store.js", "./assets/app.js",
   "./assets/img/logo-claro.svg", "./assets/img/logo-oscuro.svg", "./assets/img/isotipo.svg", "./assets/img/pattern.svg", "./assets/img/pattern-franja.svg", "./assets/img/icon-192.png",
   "./assets/fonts/AlbertSans-Regular.ttf", "./assets/fonts/AlbertSans-Medium.ttf", "./assets/fonts/AlbertSans-SemiBold.ttf"];

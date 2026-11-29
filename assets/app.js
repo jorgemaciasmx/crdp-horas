@@ -154,6 +154,7 @@
 
   /* ---------- Arranque ---------- */
   async function boot() {
+    if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
     try { await Store.init(); }
     catch (e) { root.innerHTML = '<div class="screen-center"><div class="login"><h1>No se pudo iniciar</h1><p>' + esc(e.message) + "</p></div></div>"; return; }
     if (Store.modo === "supabase") {
@@ -173,7 +174,6 @@
     window.addEventListener("hashchange", ruta);
     ruta();
     iniciarAlertas();
-    if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
   }
 
   function pantallaAcceso() {
